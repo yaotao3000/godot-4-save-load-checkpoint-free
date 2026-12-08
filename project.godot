@@ -1,0 +1,18 @@
+config_version=5
+
+[application]
+config/name="Checkpoint Lab"
+run/main_scene="res://scenes/meadow.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[autoload]
+Session="*res://session.gd"
+
+[display]
+window/size/viewport_width=1040
+window/size/viewport_height=660
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.075, 0.12, 0.14, 1)
